@@ -2958,6 +2958,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "vendor.dolby.hardware.dms@2.0",
                 "libdeccfg",
+                "libstagefright_foundation-v33",
                 "libutils",
                 "libcutils",
                 "liblog",
@@ -2993,6 +2994,7 @@ cc_prebuilt_library_shared {
                 "libdeccfg",
                 "libstagefright_omx",
                 "libstagefright_softomx",
+                "libstagefright_foundation-v33",
                 "libutils",
                 "libcutils",
                 "libmedia_omx",
@@ -6082,6 +6084,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libutils",
+                "libstagefright_foundation-v33",
                 "liblog",
                 "libxml2",
                 "libcrypto",
