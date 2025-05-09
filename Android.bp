@@ -3012,7 +3012,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libssrec",
+    name: "libstagefrightdolby",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -3020,17 +3020,13 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libssrec.so",
+                "proprietary/vendor/lib/libstagefrightdolby.so",
             ],
             shared_libs: [
-                "libaudioutils",
-                "libcutils",
+                "libstagefright_softomx",
+                "libstagefright_foundation-v33",
+                "libutils",
                 "liblog",
-                "libtinyalsa",
-                "libtinycompress",
-                "libaudioroute",
-                "libexpat",
-                "libprocessgroup",
                 "libc++",
                 "libc",
                 "libm",
