@@ -4018,21 +4018,12 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "32",
     relative_install_path: "soundfx",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
     prefer: true,
     soc_specific: true,
 }
 
 cc_prebuilt_library_shared {
-    name: "libwfduibcsinkinterface_proprietary",
+    name: "libqcbassboost",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -4040,16 +4031,11 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libwfduibcsinkinterface_proprietary.so",
+                "proprietary/vendor/lib/soundfx/libqcbassboost.so",
             ],
             shared_libs: [
-                "libmmosal_vendor",
-                "liblog",
-                "libutils",
                 "libcutils",
-                "libwfduibcsink_proprietary",
-                "libwfdcommonutils_proprietary",
-                "libwfdconfigutils_proprietary",
+                "liblog",
                 "libc++",
                 "libc",
                 "libm",
@@ -4058,12 +4044,13 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "32",
+    relative_install_path: "soundfx",
     prefer: true,
     soc_specific: true,
 }
 
 cc_prebuilt_library_shared {
-    name: "libwfduibcsrc_proprietary",
+    name: "libqcreverb",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -4071,16 +4058,11 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libwfduibcsrc_proprietary.so",
+                "proprietary/vendor/lib/soundfx/libqcreverb.so",
             ],
             shared_libs: [
-                "libmmosal_vendor",
-                "libwfdcommonutils_proprietary",
                 "liblog",
-                "libutils",
                 "libcutils",
-                "libwfdconfigutils_proprietary",
-                "libwfddisplayconfig_proprietary",
                 "libc++",
                 "libc",
                 "libm",
@@ -4089,12 +4071,13 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "32",
+    relative_install_path: "soundfx",
     prefer: true,
     soc_specific: true,
 }
 
 cc_prebuilt_library_shared {
-    name: "libwfduibcsrcinterface_proprietary",
+    name: "libqcvirt",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -4102,11 +4085,36 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libwfduibcsrcinterface_proprietary.so",
+                "proprietary/vendor/lib/soundfx/libqcvirt.so",
             ],
             shared_libs: [
-                "libmmosal_vendor",
                 "liblog",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libshoebox",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/soundfx/libshoebox.so",
+            ],
+            shared_libs: [
                 "libcutils",
                 "liblog",
                 "libc++",
